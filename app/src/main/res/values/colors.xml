@@ -1,5 +1,15 @@
 <?xml version="1.0" encoding="utf-8"?>
-<resources>
-    <color name="black">#FF000000</color>
-    <color name="white">#FFFFFFFF</color>
-</resources>
+
+    <resources>
+
+        <color name="primary">#7B61FF</color>
+
+        <color name="secondary">#00C2FF</color>
+
+        <color name="accent">#FF4FD8</color>
+
+        <color name="background">#121212</color>
+    <color name="mojify_card">#1E1E1E</color>
+        <color name="white">#FFFFFF</color>
+
+    </resources>

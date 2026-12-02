@@ -1,6 +1,16 @@
 <resources>
-    <string name="app_name">login page</string>
+    <string name="app_name">MOJIFY</string>
+    <string name="welcome">WECLCOME TO MOJIFY</string>
+    <string name="email">Email/Username</string>
+    <string name="email_hint">enter email or username</string>
+    <string name="password_hint">PASSWORD</string>
+    <string name="enter_password">Enter password</string>
+    <string name="login_error">Please enter email and password</string>
+    <string name="login_success">Logging in as </string>
+    <string name="password">PASSWORD</string>
     <string name="action_settings">Settings</string>
+<string name="login_button">Login</string>
+
     <!-- Strings used for fragments for navigation -->
     <string name="first_fragment_label">First Fragment</string>
     <string name="second_fragment_label">Second Fragment</string>
